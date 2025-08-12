@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Jasanpreet Singh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header" class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <h1 class="site-name">Jasanpreet <span class="accent">Singh</span></h1>
+        <p class="role">Full Stack Web Developer</p>
+      </div>
+
+      <div class="controls">
+        <button id="themeToggleContact" class="icon-btn" aria-hidden="true">🌙</button>
+        <button id="menuToggleContact" class="icon-btn menu-btn" aria-hidden="true">☰</button>
+      </div>
+    </div>
+
+    <nav id="nav" class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Skills</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content" class="wrap main-content">
+    <section class="contact-section">
+      <h2 class="section-title">Contact</h2>
+      <p>Have a project or question? Send a message — I aim to reply within a couple business days.</p>
+
+      <form id="contactForm" action="index.html" method="post" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="John Paul" required>
+          <p class="error" id="nameError" aria-live="polite">Please enter your name.</p>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="1234567890" required>
+          <p class="error" id="phoneError" aria-live="polite">Please enter a valid 10-digit phone number.</p>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="example@canada.com" required>
+          <p class="error" id="emailError" aria-live="polite">Please enter a valid email address.</p>
+        </div>
+
+        <div class="form-row">
+          <label for="comments">Comments</label>
+          <textarea id="comments" name="comments" rows="5"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Submit</button>
+          <button type="reset" class="btn ghost">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="wrap footer-inner">
+      <small>&copy; 2025 Jasanpreet Singh</small>
+      <nav aria-label="Footer links" class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
